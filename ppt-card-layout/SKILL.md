@@ -33,11 +33,11 @@ Turn supplied content into one clear 16:9 presentation slide. Use the `Presentat
 
 ## Visual system
 
-- Use the user's template first. Without one, use a restrained scientific-report style: one CJK-capable sans-serif family, dark neutral text, light neutral surfaces, and one cool accent color.
+- Use the user's template first. Without one, read [the user's trial color preference](../visual-color-preference/SKILL.md): the user reference palette of orange, cream, exact olive #607938, and deep brown, with readable text. Keep scientific reporting precise and preserve existing semantic color mappings.
 - Keep a clear title zone, consistent outer margins, equal internal padding, and aligned baselines.
 - Use 32 pt or larger for the slide title and at least 17 pt for body text. Use weight and spacing before adding colors.
 - Use rounded cards only because this skill is explicitly for card layouts. Keep them flat, with no dashboard controls, ornamental badges, nested cards, or heavy shadows.
-- Use one accent color for emphasis. Reserve warning colors for actual risks or exceptions.
+- Choose a dominant color and a small set of supporting colors from the trial palette as needed. Distinguish decorative accents from warning/status semantics with labels or icons.
 - Keep each card focused on one idea. Prefer a label, a key value or statement, and at most one short supporting line.
 - Use native tables for row-and-column evidence. Apply subtle horizontal dividers, readable headers, aligned numbers, explicit units, and calculated totals only when supported by the source.
 

@@ -6,6 +6,7 @@ description: Perform a read-only, defect-first review of a specified code change
 metadata:
   the-thing.category: coding-architecture
 ---
+
 # Review Agent
 
 Inspect the requested target directly and return every finding that the author would likely fix.

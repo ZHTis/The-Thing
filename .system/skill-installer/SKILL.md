@@ -6,9 +6,8 @@ description: Install Codex skills into $CODEX_HOME/skills from a curated list or
 metadata:
   short-description: Install curated skills from openai/skills or other repos
   the-thing.category: skills-tooling
-compatibility: Python 3, network access and permission to write to the selected skill installation directory.
-license: See LICENSE.txt
 ---
+
 # Skill Installer
 
 Helps install skills. By default these are from https://github.com/openai/skills/tree/main/skills/.curated, but users can also provide other locations. Experimental skills live in https://github.com/openai/skills/tree/main/skills/.experimental and can be installed the same way.

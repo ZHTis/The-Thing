@@ -52,14 +52,19 @@
 - [wizard](wizard/SKILL.md)
 - [workstation-ssh-workflow](workstation-ssh-workflow/SKILL.md)
 
-## 绘图与建模（20）
+## 绘图与建模（24）
 
 - [drawing-gif-gesture](drawing-gif-gesture/SKILL.md)
 - [drawing-html-assembly](drawing-html-assembly/SKILL.md)
+- [drawing-html-syllable-bubbles](drawing-html-syllable-bubbles/SKILL.md)
+- [drawing-pdf-scientific-report](drawing-pdf-scientific-report/SKILL.md)
 - [drawing-png-cad-preview](drawing-png-cad-preview/SKILL.md)
 - [drawing-png-gesture-preview](drawing-png-gesture-preview/SKILL.md)
 - [drawing-png-print-table](drawing-png-print-table/SKILL.md)
+- [drawing-mp4-psychopy-preview](drawing-mp4-psychopy-preview/SKILL.md)
 - [drawing-png-psychopy-preview](drawing-png-psychopy-preview/SKILL.md)
+- [drawing-png-neuroanatomy](drawing-png-neuroanatomy/SKILL.md)
+- [drawing-blend-atlas-section](drawing-blend-atlas-section/SKILL.md)
 - [drawing-png-qt-widget-preview](drawing-png-qt-widget-preview/SKILL.md)
 - [drawing-png-reference-composite](drawing-png-reference-composite/SKILL.md)
 - [drawing-png-research-overview](drawing-png-research-overview/SKILL.md)
@@ -73,9 +78,12 @@
 - [drawing-technique-tracker](drawing-technique-tracker/SKILL.md)
 - [drawing-xlsx-spatial-preview](drawing-xlsx-spatial-preview/SKILL.md)
 - [imagegen](.system/imagegen/SKILL.md)（系统随附）
+- [visual-color-preference](visual-color-preference/SKILL.md)（绘图与网页试用配色）
 - [work-pets-support](work-pets-support/SKILL.md)（官方流程补充与独立Codex兼容）
 
-## 文档与汇报（6）
+## 文档与汇报（7）
+
+- [anti-defensive-writing](anti-defensive-writing/SKILL.md)
 
 - [asd-ste100](asd-ste100/SKILL.md)
 - [ppt-card-layout](ppt-card-layout/SKILL.md)

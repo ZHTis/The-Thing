@@ -1,0 +1,39 @@
+{
+  "note": "用户截图指定橙/奶油白/橄榄绿/深棕组合。primary沿用用户明确HEX，其余为截图转sRGB后的中央区域中位数近似。",
+  "reference_url": "https://colorhunt.co",
+  "reference_status": "User screenshot provided; website returned 403; original website HEX codes not verified.",
+  "reference_image": "截屏2026-11-26 18.24.40.png",
+  "sampling": "Embedded Display ICC profile converted to sRGB before sampling; no image file altered or exported.",
+  "colors": {
+    "primary": "#607938",
+    "accent": "#CD7F24",
+    "surface": "#EDDDC7",
+    "ink": "#553618"
+  },
+  "auxiliary": {
+    "white": "#FFFFFF",
+    "dark_text_on_accent": "#241A10"
+  },
+  "on_fill": {
+    "primary": "#FFFFFF",
+    "accent": "#241A10",
+    "surface": "ink",
+    "ink": "surface"
+  },
+  "exactness": {
+    "primary": "User specified exact #607938",
+    "accent": "Screenshot approximation",
+    "surface": "Screenshot approximation",
+    "ink": "Screenshot approximation"
+  },
+  "scientific_plot": {
+    "colors": [
+      "#0072B2",
+      "#E6AC00"
+    ],
+    "background": "#FFFFFF",
+    "interval_alpha": 0.1,
+    "source": "User approved blue/yellow rendered PSD comparison on 2026-11-27",
+    "priority": "Default for scientific comparison plots; preserve semantic colormaps and explicit templates"
+  }
+}

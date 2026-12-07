@@ -34,6 +34,10 @@ Use when at least three items share the same attributes or exact values need loo
 - Use native table objects, short headers, subtle horizontal rules, and aligned numeric columns.
 - Highlight only the comparison that matters. Avoid coloring every cell.
 
+## Categorical word maps
+
+To show how a vocabulary was balanced, place each word at the intersection of its category and its recorded feature. Use editable word labels. A shared count can appear in the column heading after checking it against each category. A second feature with equal marginal counts can use one proportional strip labeled “per group.” Compare the exported word placements and any highlighted additions with the source records. [Tested slide and source](local-cases.md#balanced-word-map)
+
 ## Timeline cards
 
 Use for 3-6 ordered stages, dated events, or decision gates.

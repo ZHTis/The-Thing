@@ -66,10 +66,14 @@
       "imagegen",
       "drawing-gif-gesture",
       "drawing-html-assembly",
+      "drawing-html-syllable-bubbles",
+      "drawing-pdf-scientific-report",
       "drawing-png-cad-preview",
       "drawing-png-gesture-preview",
       "drawing-png-print-table",
       "drawing-png-psychopy-preview",
+      "drawing-png-neuroanatomy",
+      "drawing-blend-atlas-section",
       "drawing-png-qt-widget-preview",
       "drawing-png-reference-composite",
       "drawing-png-research-overview",
@@ -81,7 +85,9 @@
       "drawing-svg-cognitive-map",
       "drawing-svg-workflow-diagram",
       "drawing-xlsx-spatial-preview",
-      "drawing-technique-tracker"
+      "drawing-technique-tracker",
+      "visual-color-preference",
+      "drawing-mp4-psychopy-preview"
     ]
   },
   "documents-reports": {
@@ -92,7 +98,8 @@
       "pr",
       "writing-beats",
       "writing-fragments",
-      "writing-shape"
+      "writing-shape",
+      "anti-defensive-writing"
     ]
   },
   "handoff-retrospective": {
